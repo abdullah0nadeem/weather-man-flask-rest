@@ -6,9 +6,9 @@ venv/
 .env
 data/*.json
 data/.gitkeep
-!data/.gitkeep
 .pytest_cache/
 .mypy_cache/
 .idea/
 .vscode/
-.claude/
+.claude
+.claude/*.json

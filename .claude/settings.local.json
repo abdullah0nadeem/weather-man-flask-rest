@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/abdullah.nadeem/Desktop/arbisoft/backend/weather_man_flask/**)",
+      "Bash(python3.11 --version)"
+    ]
+  }
+}
